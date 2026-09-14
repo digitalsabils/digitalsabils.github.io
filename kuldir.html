@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <meta name="description"
+            content="Digital Sabīls is a research project by anthropologist Tessa Farmer that focuses on the role of vernacular sabīls, or charitable water fountains, in Cairo, Egypt.">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Digital Sabīls</title>
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+            rel="stylesheet"
+            integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH"
+            crossorigin="anonymous">
+        <link rel="stylesheet" type="text/css" href="css/style.css" />
+        <link rel="stylesheet" type="text/css" href="css/lightbox.css" />
+        <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js" integrity="sha384-I7E8VVD/ismYTF4hNIPjVp/Zjvgyol6VFvRkX/vR+Vc4jQkC+hVqc2pM8ODewa9r" crossorigin="anonymous"></script>
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.min.js" integrity="sha384-0pUGZvbkm6XF6gxjEnlmuGrJXVbNuzT9qBBavbLwCsOGabYfZo0T0to5eqruptLy" crossorigin="anonymous"></script>
+        <script src="https://code.jquery.com/jquery-3.7.1.min.js" integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo=" crossorigin="anonymous"></script>
+        <script src="js/index_functions.js"></script>
+        <script src="js/lightbox-plus-jquery.js"></script>
+        <!-- Google Fonts -->
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link
+            href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&amp;display=swap"
+            rel="stylesheet">
+    </head>
+    <body>
+        <header>
+            <nav class="navbar navbar-expand-lg bg-body-tertiary">
+                <div class="container-fluid">
+                    <a class="navbar-brand">Digital Sabīls</a>
+                    <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                        data-bs-target="#navbarSupportedContent"
+                        aria-controls="navbarSupportedContent" aria-expanded="false"
+                        aria-label="Toggle navigation">
+                        <span class="navbar-toggler-icon"></span>
+                    </button>
+                    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                        <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                            <li class="nav-item">
+                                <a class="nav-link" aria-current="page" href=index.html
+                                    >Home</a>
+                            </li>
+                            <li class="nav-item dropdown">
+                                <a class="nav-link dropdown-toggle" role="button"
+                                    data-bs-toggle="dropdown" aria-expanded="false">About</a>
+                                <ul class="dropdown-menu">
+                                    <li>
+                                        <a class="dropdown-item" href="about.html">Project</a>
+                                    </li>
+                                    <li>
+                                        <a class="dropdown-item" href="team.html">Team</a>
+                                    </li>
+                                </ul>
+                            <li class="nav-item dropdown">
+                                <a class="nav-link dropdown-toggle" role="button"
+                                    data-bs-toggle="dropdown" aria-expanded="false">History</a>
+                                <ul class="dropdown-menu">
+                                    <li>
+                                        <a class="dropdown-item" href="scholarship.html"
+                                            >Scholarship</a>
+                                    </li>
+                                    <li>
+                                        <a class="dropdown-item" href="construction.html">Old sabīl
+                                            kuttab</a>
+                                    </li>
+                                </ul>
+                            <li class="nav-item">
+                                <a class="nav-link" href="map.html">Map</a>
+                            </li>
+                            <li class="nav-item dropdown">
+                                <a class="nav-link dropdown-toggle" role="button"
+                                    data-bs-toggle="dropdown" aria-expanded="false"
+                                    >Visualization</a>
+                                <ul class="dropdown-menu">
+                                    <li>
+                                        <a class="dropdown-item" href="construction.html">VR
+                                            Streetscape</a>
+                                    </li>
+                                    <li>
+                                        <a class="dropdown-item" href="construction.html">3D
+                                            Objects</a>
+                                    </li>
+                                </ul>
+                            <li class="nav-item dropdown">
+                                <a class="nav-link dropdown-toggle active" role="button"
+                                    data-bs-toggle="dropdown" aria-expanded="false">Types/Form</a>
+                                <ul class="dropdown-menu">
+                                    <li>
+                                        <a class="dropdown-item" href="ula.html">Ula</a>
+                                    </li>
+                                    <li>
+                                        <a class="dropdown-item" href="zir.html">Zīr</a>
+                                    </li>
+                                    <li>
+                                        <a class="dropdown-item" href="kulman.html">Kūlmān</a>
+                                    </li>
+                                    <li>
+                                        <a class="dropdown-item" href="kuldir.html">Kuldīr</a>
+                                    </li>
+                                    <li>
+                                        <a class="dropdown-item" href="birmil.html">Birmil</a>
+                                    </li>
+                                    <li>
+                                        <a class="dropdown-item" href="animal.html">Animal</a>
+                                    </li>
+                                </ul>
+                                <!--                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle" role="button"
+                                data-bs-toggle="dropdown" aria-expanded="false">Language</a>
+                            <ul class="dropdown-menu">
+                                <li>
+                                    <a class="dropdown-item" href="construction.html">English</a>
+                                </li>
+                                <li>
+                                    <a class="dropdown-item" href="construction.html">Arabic</a>
+                                </li>
+                                <li>
+                                    <a class="dropdown-item" href="construction.html">Turkish</a>
+                                </li>
+                                <li>
+                                    <a class="dropdown-item" href="construction.html">Farsi</a>
+                                </li>-->
+                                <!--                            </ul>-->
+                        </ul>
+                    </div>
+                </div>
+            </nav>
+        </header>
+        <main>
+            <div class="content">
+                <div class="row">
+                    <div class="col-md-12 text-column">
+                        <h1>Kuldīr</h1>
+                        <br>
+                        <p style="text-align: justify">Kūldīrs are mechanized water coolers and are
+                            the only form of sabīl that must be connected to water and electricity.
+                            They are by far the most expensive option to purchase and maintain, and
+                            must be installed by plumbers. Many kūldīrs are encased in a metal frame
+                            to prevent the theft of parts and damage by passing cars. Sabīls located
+                            in mosques are often kūldīrs.</p>
+                    </div>
+                </div>
+                <div class="col-md-12 text-column gallery-heading">
+                    <h2>Kuldīr Photograph Gallery</h2>
+                </div>
+                <div class="col-md-12 gallery-container">
+                    <div class=gallery>
+                        <a href="images/kuldir1.jpg" data-lightbox="kuldir"
+                            data-title="Most sabīls are constructed from silver-colored metal, though some feature gold-toned finishes to appear more decorative; the sticker visible through the grate identifies this sabīl as a form of perpetual charity. Photography by Francisca Reis.">
+                            <img src="images/kuldir1.jpg"
+                                alt="An older man in a light grey sweater stands in the shadows of an overhang next to a kūldīr with three taps and made of shiny gold metal. The kūldīr is covered in a black metal cage and has scraps of wood on top."
+                            >
+                        </a>
+                        <a href="images/kuldir2.jpg" data-lightbox="kuldir"
+                            data-title="A young man drinking from a kūldīr. Photo by Tessa Farmer.">
+                            <img src="images/kuldir2.jpg"
+                                alt="A young man with a black and white striped shirt stands in front of kūldīr, drinking from a cup. The kūldīr is on a raised block of concrete in front of residential building and a street sign in Arabic is on the wall behind."
+                            >
+                        </a>
+                        <a href="images/kuldir3.jpg" data-lightbox="kuldir"
+                            data-title="This kūldīr is located on the outside wall of a neighborhood mosque. The sticker above the taps has a verse from the Quran: We made from water every living thing (21:30). Photo by Tessa Farmer.">
+                            <img src="images/kuldir3.jpg"
+                                alt="A kūldīr sits in a metal cage attached to a wall and surrounded by plants. The kūldīr has three taps and two plastic cups attached, one green and one blue."
+                            >
+                        </a>
+                        <a href="images/kuldir4.jpg" data-lightbox="kuldir"
+                            data-title="This is an old but still functional kūldīr, attached to a wall in front of a black and white mural of women and a pigeon tower. Photo by Tessa Farmer.">
+                            <img src="images/kuldir4.jpg"
+                                alt="An old but still functional kūldīr is attached to a wall in front of a black and white mural of women and a pigeon tower. The kūldīr is held to the wall with a piece of rebar."
+                            >
+                        </a>
+                        <a href="images/kuldir5.jpg" data-lightbox="kuldir"
+                            data-title="The sign hanging to the left of this kūldīr identifies the sabīl as an act of perpetual charity; notably, it features a photograph of the woman to whom it is dedicated, whereas such images more commonly depict young men. Photo by Tessa Farmer.">
+                            <img src="images/kuldir5.jpg"
+                                alt="A kūldīr is attached to the side of residential building below a window with green wooden shutters. On the wall behind is a memorial poster with a photograph of a woman and the kaaba and text in Arabic."
+                            >
+                        </a>
+                        <a href="images/kuldir6.jpg" data-lightbox="kuldir"
+                            data-title="As with a kūlmān shown elsewhere on the site, the status of this kūldīr as a sabīl is somewhat ambiguous: it serves restaurant customers but is also available to passersby. Photography by Francisca Reis.">
+                            <img src="images/kuldir6.jpg"
+                                alt="Two older men sit at the tables of a street-side restaurant. One man is in a white galabia and is looking at his phone. The other man has a beard and is wearing light colored slacks and a blue and white shirt. Next to the tables is a metal kūldīr with two taps and a red plastic cup. Next to the wall is a Coca-Cola machine. On the wall behind are several signs in Arabic."
+                            >
+                        </a>
+                        <a href="images/kuldir7.jpg" data-lightbox="kuldir"
+                            data-title="In this photo, it is easy to spot the electrical wires for this kūldīr, and the short orange tube coming from the bottom of the kūldīr directs runoff into an adjacent sewage drain. Photography by Francisca Reis.">
+                            <img src="images/kuldir7.jpg"
+                                alt="A metal kūldīr with three taps and a metal cup is attached to the wall of a building next to a shop. Inside the shop is a Coca-Cola machine. On the wall above the sabīl are many electrical wires, and a short orange tube comes out from the bottom of the kūldīr."
+                            >
+                        </a>
+                        <a href="images/kuldir8.jpg" data-lightbox="kuldir"
+                            data-title="Photography by Francisca Reis.">
+                            <img src="images/kuldir8.jpg"
+                                alt="Several older men sit in a coffee shop looking towards the camera. A light blue older kūldīr with two taps is attached to the wall of the shop and an orange plastic cup sits on the ledge of the sabīl. Several signs can be seen on the top and nearby walls."
+                            >
+                        </a>
+                        <a href="images/kuldir9.jpg" data-lightbox="kuldir"
+                            data-title="Photography by Francisca Reis.">
+                            <img src="images/kuldir9.jpg"
+                                alt="A green plywood hut with a door and curtains sits under a tree. A motorcycle is parked outside to the left. To the right a man with an orange t-shirt and jeans is washing his hands at a kūldīr."
+                            >
+                        </a>
+                        <a href="images/kuldir10.jpg" data-lightbox="kuldir"
+                            data-title="Photography by Francisca Reis.">
+                            <img src="images/kuldir10.jpg"
+                                alt="A kūldīr with two taps is attached to the wall in a row of shops. The kūldīr is shaded with a white and black striped awning. An older man in a purple shirt is walking by and there are signs and writing on the walls of the shops."
+                            >
+                        </a>
+                        <a href="images/kuldir11.jpg" data-lightbox="kuldir"
+                            data-title="Photography by Francisca Reis.">
+                            <img src="images/kuldir11.jpg"
+                                alt="A middle-aged man in a blue shirt and jeans is looking at the camera and smiling next to a kūldīr with four taps and two plastic cups.  Behind can be seen the marble walls of shops. Next to the sabīls is a short plant."
+                            >
+                        </a>
+                        <a href="images/kuldir12.jpg" data-lightbox="kuldir"
+                            data-title="Photography by Francisca Reis.">
+                            <img src="images/kuldir12.jpg"
+                                alt="A woman in a black abaya and red hijab is getting water from a kūldīr attached to a wall in front of a colorful mural. A storefront is open in the building, with a girl looking out from behind the counter, a tan dog laying in front and a woman in a black abaya and hijab is standing outside the store near a red plastic chair."
+                            >
+                        </a>
+                        <a href="images/kuldir13.jpg" data-lightbox="kuldir"
+                            data-title="Photography by Francisca Reis.">
+                            <img src="images/kuldir13.jpg"
+                                alt="An old kūldīr is framed next to a light blue cabinet with 50kg bags of cement on top. The kūldīr has one working tap, a light blue plastic cup and advertisement stickers plastered on the body of the sabīl."
+                            >
+                        </a>
+                        <a href="images/kuldir14.jpg" data-lightbox="kuldir"
+                            data-title="Photography by Francisca Reis.">
+                            <img src="images/kuldir14.jpg"
+                                alt="A middle-aged man is standing in a doorway next to two kūldīrs along a wall. The kūldīr on the left has a blue plastic and a metal cup."
+                            >
+                        </a>
+                        <a href="images/kuldir15.jpg" data-lightbox="kuldir"
+                            data-title="Photography by Francisca Reis.">
+                            <img src="images/kuldir15.jpg"
+                                alt="A stone building with a carved wooden door has two green trees growing out of the sidewalk in front of it. Between the trees a broken kūldīr sits in a metal frame and a white bathroom sink is cemented into the ground to its right. Behind the kūldīr is a wrought iron fence and wall around a green area."
+                            >
+                        </a>
+                        <a href="images/kuldir16.jpg" data-lightbox="kuldir"
+                            data-title="A woman fills her plastic water bottle at a kūldīr. Photo by Tessa Farmer.">
+                            <img src="images/kuldir16.jpg"
+                                alt="A woman in a black abaya and white hijab fills her small plastic bottle from a kūldīr on the sidewalk in front of a woodworking workshop."
+                            >
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </main>
+        <!-- FOOTER START-->
+        <footer>
+            <div class="container-fluid" id="footer">
+                <div class="row">
+                    <div class="col-md-4">
+                        <a href="https://www.iath.virginia.edu/">
+                            <img class=footerImage src="images/IATH_horizontal_white.png"
+                                alt="UVA IATH Logo" />
+                        </a>
+                    </div>
+                    <div class="col-md-4" style="padding-top:30px">
+                        <p>Directed by <a href="https://anthropology.as.virginia.edu/tessa-farmer"
+                                >Tessa Farmer</a>.</p>
+                    </div>
+                    <div class="col-md-4" style="padding-top:30px">
+                        <p><a href="https://www.virginia.edu/copyright">©</a> 2026 The Rector &
+                            Visitors of the University of Virginia.</p>
+                    </div>
+                </div>
+            </div>
+        </footer>
+        <!-- FOOTER END-->
+    </body>
+</html>

@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <meta name="description"
+            content="Digital Sabīls is a research project by anthropologist Tessa Farmer that focuses on the role of vernacular sabīls, or charitable water fountains, in Cairo, Egypt.">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Digital Sabīls</title>
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+            rel="stylesheet"
+            integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH"
+            crossorigin="anonymous">
+        <link rel="stylesheet" type="text/css" href="css/style.css" />
+        <link rel="stylesheet" type="text/css" href="css/lightbox.css" />
+        <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js" integrity="sha384-I7E8VVD/ismYTF4hNIPjVp/Zjvgyol6VFvRkX/vR+Vc4jQkC+hVqc2pM8ODewa9r" crossorigin="anonymous"></script>
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.min.js" integrity="sha384-0pUGZvbkm6XF6gxjEnlmuGrJXVbNuzT9qBBavbLwCsOGabYfZo0T0to5eqruptLy" crossorigin="anonymous"></script>
+        <script src="https://code.jquery.com/jquery-3.7.1.min.js" integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo=" crossorigin="anonymous"></script>
+        <script src="js/index_functions.js"></script>
+        <script src="js/lightbox-plus-jquery.js"></script>
+        <!-- Google Fonts -->
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link
+            href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&amp;display=swap"
+            rel="stylesheet">
+    </head>
+    <body>
+        <header>
+            <nav class="navbar navbar-expand-lg bg-body-tertiary">
+                <div class="container-fluid">
+                    <a class="navbar-brand">Digital Sabīls</a>
+                    <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                        data-bs-target="#navbarSupportedContent"
+                        aria-controls="navbarSupportedContent" aria-expanded="false"
+                        aria-label="Toggle navigation">
+                        <span class="navbar-toggler-icon"></span>
+                    </button>
+                    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                        <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                            <li class="nav-item">
+                                <a class="nav-link" aria-current="page" href=index.html
+                                    >Home</a>
+                            </li>
+                            <li class="nav-item dropdown">
+                                <a class="nav-link dropdown-toggle" role="button"
+                                    data-bs-toggle="dropdown" aria-expanded="false">About</a>
+                                <ul class="dropdown-menu">
+                                    <li>
+                                        <a class="dropdown-item" href="about.html">Project</a>
+                                    </li>
+                                    <li>
+                                        <a class="dropdown-item" href="team.html">Team</a>
+                                    </li>
+                                </ul>
+                            <li class="nav-item dropdown">
+                                <a class="nav-link dropdown-toggle" role="button"
+                                    data-bs-toggle="dropdown" aria-expanded="false">History</a>
+                                <ul class="dropdown-menu">
+                                    <li>
+                                        <a class="dropdown-item" href="scholarship.html"
+                                            >Scholarship</a>
+                                    </li>
+                                    <li>
+                                        <a class="dropdown-item" href="construction.html">Old sabīl
+                                            kuttab</a>
+                                    </li>
+                                </ul>
+                            <li class="nav-item">
+                                <a class="nav-link" href="map.html">Map</a>
+                            </li>
+                            <li class="nav-item dropdown">
+                                <a class="nav-link dropdown-toggle" role="button"
+                                    data-bs-toggle="dropdown" aria-expanded="false"
+                                    >Visualization</a>
+                                <ul class="dropdown-menu">
+                                    <li>
+                                        <a class="dropdown-item" href="construction.html">VR
+                                            Streetscape</a>
+                                    </li>
+                                    <li>
+                                        <a class="dropdown-item" href="construction.html">3D
+                                            Objects</a>
+                                    </li>
+                                </ul>
+                            <li class="nav-item dropdown">
+                                <a class="nav-link dropdown-toggle active" role="button"
+                                    data-bs-toggle="dropdown" aria-expanded="false">Types/Form</a>
+                                <ul class="dropdown-menu">
+                                    <li>
+                                        <a class="dropdown-item" href="ula.html">Ula</a>
+                                    </li>
+                                    <li>
+                                        <a class="dropdown-item" href="zir.html">Zīr</a>
+                                    </li>
+                                    <li>
+                                        <a class="dropdown-item" href="kulman.html">Kūlmān</a>
+                                    </li>
+                                    <li>
+                                        <a class="dropdown-item" href="kuldir.html">Kuldīr</a>
+                                    </li>
+                                    <li>
+                                        <a class="dropdown-item" href="birmil.html">Birmil</a>
+                                    </li>
+                                    <li>
+                                        <a class="dropdown-item" href="animal.html">Animal</a>
+                                    </li>
+                                </ul>
+                                <!--                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle" role="button"
+                                data-bs-toggle="dropdown" aria-expanded="false">Language</a>
+                            <ul class="dropdown-menu">
+                                <li>
+                                    <a class="dropdown-item" href="construction.html">English</a>
+                                </li>
+                                <li>
+                                    <a class="dropdown-item" href="construction.html">Arabic</a>
+                                </li>
+                                <li>
+                                    <a class="dropdown-item" href="construction.html">Turkish</a>
+                                </li>
+                                <li>
+                                    <a class="dropdown-item" href="construction.html">Farsi</a>
+                                </li>-->
+                                <!--                            </ul>-->
+                        </ul>
+                    </div>
+                </div>
+            </nav>
+        </header>
+        <main>
+            <div class="content">
+                <div class="row">
+                    <div class="col-md-12 text-column">
+                        <h1>Kūlmān</h1>
+                        <br>
+                        <p style="text-align: justify">Kūlmāns are insulated plastic jugs with a
+                            spout, often mounted in metal frames or set on tables near shop
+                            entrances, and generally accompanied by a small cup attached by string.
+                            Kūlmāns offer colder water through the daily addition of ice, often in
+                            the form of a frozen bottle of water that is added along with the fresh
+                            water each day. Kūlmāns are moderately expensive but are also a common
+                            household item, so are the form that most often circulates between
+                            public and private use depending on season and personal
+                            circumstances.</p>
+                    </div>
+                </div>
+                <div class="col-md-12 text-column gallery-heading">
+                    <h2>Kūlmān Photograph Gallery</h2>
+                </div>
+                <div class="col-md-12 gallery-container">
+                    <div class=gallery>
+                        <a href="images/kulman1.jpg" data-lightbox="kulman"
+                            data-title="This image illustrates the routine care of sabīls, including interior and exterior cleaning, which plays a key role in how Cairenes assess and choose among them. Photography by Francisca Reis.">
+                            <img src="images/kulman1.jpg"
+                                alt="A man uses a large plastic water bottle to wash the outside of a blue kūlmān set on top of a pink stool and a stack of books. Next to the stool is an orange and white kūlmān on the ground."
+                            >
+                        </a>
+                        <a href="images/kulman2.jpg" data-lightbox="kulman"
+                            data-title="Kūlmān sabīls are generally refilled once per day, with more frequent refilling required during hotter months and in areas with heavy foot traffic. Photography by Francisca Reis.">
+                            <img src="images/kulman2.jpg"
+                                alt="Two teenage boys use a large water bottle to fill an orange kūlmān sabīl that is sitting on a wooden stand in front of shops. A motorcycle is parked to the left, a man in a blue shirt and jeans is walking away from the sabīl and a group of women in hijab are walking towards the sabīl."
+                            >
+                        </a>
+                        <a href="images/kulman3.jpg" data-lightbox="kulman"
+                            data-title="Positioned outside a small workshop, this kūlmān sabīl provides water for both workers and pedestrians, with the cup tied by a string to discourage theft. Photography by Francisca Reis.">
+                            <img src="images/kulman3.jpg"
+                                alt="A red kūlmān sits on top of a dark wooden stool next to a door. A tin cup is sitting on top of the kūlmān and is attached by a string."
+                            >
+                        </a>
+                        <a href="images/kulman4.jpg" data-lightbox="kulman"
+                            data-title="The practice of refilling plastic bottles at sabīls is common among Cairenes, reflecting both practical considerations of portability and a heightened awareness of hygiene associated with shared cups. Photography by Francisca Reis.">
+                            <img src="images/kulman4.jpg"
+                                alt="One teenage boy wearing a red shirt is filling a small plastic water bottle from an orange kūlmān hanging on the wall of a residential building, and next to him is another teenage boy in a blue shirt with a tray of teacups covered with small metal dishes. Both people are looking at the camera and smiling."
+                            >
+                        </a>
+                        <a href="images/kulman5.jpg" data-lightbox="kulman"
+                            data-title="Children are a primary group served by sabīls, especially in residential neighborhoods where they spend a lot of time playing and socializing in the street. At the same time, misuse or damage by children is among the most common concerns raised by sabīl keepers. Photography by Francisca Reis.">
+                            <img src="images/kulman5.jpg"
+                                alt="An older man in a red shirt with white stripes leans on a display case full of lightbulbs in front of a small shop while a boy with a backpack and pink shirt drinks out of a metal cup attached to an orange kūlmān sabīl."
+                            >
+                        </a>
+                        <a href="images/kulman6.jpg" data-lightbox="kulman"
+                            data-title="The use of a glass cup for this sabīl is uncommon, possibly reflecting its location in a wealthier area of the city. Photography by Francisca Reis.">
+                            <img src="images/kulman6.jpg"
+                                alt="Two young men stand in front of an eyewear store, one man wearing an orange shirt and glasses is facing away and grabbing the other man’s hand. Next to the store is a large poster of a man and a woman in sunglasses, and in front of that is a blue kūlmān sabīl set on a brown plastic stool with a glass cup set on top and a motorcycle parked next to it."
+                            >
+                        </a>
+                        <a href="images/kulman7.jpg" data-lightbox="kulman"
+                            data-title="Kūlmāns are a common household object and can be purchased in many home good stores. They can circulate between domestic and public contexts, moving from indoor use in cooler months to functioning as sabīls at doorsteps during the summer. Photo by Tessa Farmer.">
+                            <img src="images/kulman7.jpg"
+                                alt="Boxes of Tank brand kūlmāns are displayed in a home goods store, with red and white kūlmāns outside of their boxes on the shelf next to them and laundry racks set in front. All objects have paper price tags in Arabic."
+                            >
+                        </a>
+                        <a href="images/kulman8.jpg" data-lightbox="kulman"
+                            data-title="The caretaker of this sabīl brings these water bottles of ice with him each morning on his one-hour commute to work on public transportation. Photo by Tessa Farmer.">
+                            <img src="images/kulman8.jpg"
+                                alt="A man is holding open an orange kūlmān sabīl to show that inside the sabīl are many water bottles of ice. The man is holding a blue plastic cup with the same hand he is using to hold the handle of the kūlmān."
+                            >
+                        </a>
+                        <a href="images/kulman9.jpg" data-lightbox="kulman"
+                            data-title="The sign behind these two sabīls starts out with a verse from the Quran: ‘We made from water every living thing (21:30).’ The following two lines: ‘Oh God, peace and blessings be upon Syedna Muhammad, the Seal of the Prophets. A prayer for a good end (death), and peace be upon his family and companions.’ Photography by Francisca Reis.">
+                            <img src="images/kulman9.jpg"
+                                alt="A man in a white t-shirt and grey messenger bag is standing in front of a metal rack with two orange and white kūlmāns attached to it. The man is reaching for the metal cup on the lefthand kūlmān. Behind the metal rack is a wall with a large blue poster with red and yellow writing in Arabic."
+                            >
+                        </a>
+                        <a href="images/kulman10.jpg" data-lightbox="kulman"
+                            data-title="This example highlights the ambiguous status of some objects: while the kūlmān is set out for customers of the food cart, it also functions as a sabīl, available to passersby in keeping with the idea of water as a divine gift. Photography by Francisca Reis.">
+                            <img src="images/kulman10.jpg"
+                                alt="Two men are standing behind a metal food cart looking at the camera. On the ledge of the food cart to the right is a small blue kūlmān and a metal cup, while on the left side of the ledge is a stack of soda bottles three levels high. Next to this is another metal food cart with vegetables and cartons on display."
+                            >
+                        </a>
+                        <a href="images/kulman11.jpg" data-lightbox="kulman"
+                            data-title="Photography by Francisca Reis.">
+                            <img src="images/kulman11.jpg"
+                                alt="Two older men sit on plastic chairs in front of a residential building, with cups of tea on a plastic stool in front of them. To the right is a red kūlmān with a white lid sitting on a matching brown plastic stool. On top of the kūlmān are sitting a plastic cup and bottle. A sign above the door to the right is written in English and Arabic. The English  reads “Specialist in Tropical and Internal Medicine Liverpool England.”"
+                            >
+                        </a>
+                        <a href="images/kulman12.jpg" data-lightbox="kulman"
+                            data-title="Sabīls are often found in busy shopping areas and intersections with heavy foot traffic. Photography by Francisca Reis.">
+                            <img src="images/kulman12.jpg"
+                                alt="A black and white photograph of a woman in a market area in a black abaya and hijab standing next to a kūlmān sabīl on a stand. In the background can been seen other carts in the market area with customers."
+                            >
+                        </a>
+                        <a href="images/kulman13.jpg" data-lightbox="kulman"
+                            data-title="Photography by Francisca Reis.">
+                            <img src="images/kulman13.jpg"
+                                alt="A blue sabīl with a white lid sits on a short stool in front of two archways framing menswear stores. A red plastic cup is sitting on top of the sabīl and two men in light-colored polo shirts and jeans are sitting on plastic chairs facing the sabīl."
+                            >
+                        </a>
+                        <a href="images/kulman14.jpg" data-lightbox="kulman"
+                            data-title="The owner of this sabīl used to have a kūldīr, but switched to kūlmāns the previous year because a young man died via electrocution when drinking from a faulty kūldīr in his neighborhood. Photo by Tessa Farmer.">
+                            <img src="images/kulman14.jpg"
+                                alt="A blue kūlmān with a white lid is attached to a light blue wall by a metal stand."
+                            >
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </main>
+        <!-- FOOTER START-->
+        <footer>
+            <div class="container-fluid" id="footer">
+                <div class="row">
+                    <div class="col-md-4">
+                        <a href="https://www.iath.virginia.edu/">
+                            <img class=footerImage src="images/IATH_horizontal_white.png"
+                                alt="UVA IATH Logo" />
+                        </a>
+                    </div>
+                    <div class="col-md-4" style="padding-top:30px">
+                        <p>Directed by <a href="https://anthropology.as.virginia.edu/tessa-farmer"
+                                >Tessa Farmer</a>.</p>
+                    </div>
+                    <div class="col-md-4" style="padding-top:30px">
+                        <p><a href="https://www.virginia.edu/copyright">©</a> 2026 The Rector &
+                            Visitors of the University of Virginia.</p>
+                    </div>
+                </div>
+            </div>
+        </footer>
+        <!-- FOOTER END-->
+    </body>
+</html>

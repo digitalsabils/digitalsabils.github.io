@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <meta name="description"
+            content="Digital Sabīls is a research project by anthropologist Tessa Farmer that focuses on the role of vernacular sabīls, or charitable water fountains, in Cairo, Egypt.">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Digital Sabīls</title>
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+            rel="stylesheet"
+            integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH"
+            crossorigin="anonymous">
+        <link rel="stylesheet" type="text/css" href="css/style.css" />
+        <link rel="stylesheet" type="text/css" href="css/lightbox.css" />
+        <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js" integrity="sha384-I7E8VVD/ismYTF4hNIPjVp/Zjvgyol6VFvRkX/vR+Vc4jQkC+hVqc2pM8ODewa9r" crossorigin="anonymous"></script>
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.min.js" integrity="sha384-0pUGZvbkm6XF6gxjEnlmuGrJXVbNuzT9qBBavbLwCsOGabYfZo0T0to5eqruptLy" crossorigin="anonymous"></script>
+        <script src="https://code.jquery.com/jquery-3.7.1.min.js" integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo=" crossorigin="anonymous"></script>
+        <script src="js/index_functions.js"></script>
+        <script src="js/lightbox-plus-jquery.js"></script>
+        <!-- Google Fonts -->
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link
+            href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&amp;display=swap"
+            rel="stylesheet">
+    </head>
+    <body>
+        <header>
+            <nav class="navbar navbar-expand-lg bg-body-tertiary">
+                <div class="container-fluid">
+                    <a class="navbar-brand">Digital Sabīls</a>
+                    <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                        data-bs-target="#navbarSupportedContent"
+                        aria-controls="navbarSupportedContent" aria-expanded="false"
+                        aria-label="Toggle navigation">
+                        <span class="navbar-toggler-icon"></span>
+                    </button>
+                    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                        <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                            <li class="nav-item">
+                                <a class="nav-link" aria-current="page" href=index.html
+                                    >Home</a>
+                            </li>
+                            <li class="nav-item dropdown">
+                                <a class="nav-link dropdown-toggle" role="button"
+                                    data-bs-toggle="dropdown" aria-expanded="false">About</a>
+                                <ul class="dropdown-menu">
+                                    <li>
+                                        <a class="dropdown-item" href="about.html">Project</a>
+                                    </li>
+                                    <li>
+                                        <a class="dropdown-item" href="team.html">Team</a>
+                                    </li>
+                                </ul>
+                            <li class="nav-item dropdown">
+                                <a class="nav-link dropdown-toggle" role="button"
+                                    data-bs-toggle="dropdown" aria-expanded="false">History</a>
+                                <ul class="dropdown-menu">
+                                    <li>
+                                        <a class="dropdown-item" href="scholarship.html"
+                                            >Scholarship</a>
+                                    </li>
+                                    <li>
+                                        <a class="dropdown-item" href="construction.html">Old sabīl
+                                            kuttab</a>
+                                    </li>
+                                </ul>
+                            <li class="nav-item">
+                                <a class="nav-link" href="map.html">Map</a>
+                            </li>
+                            <li class="nav-item dropdown">
+                                <a class="nav-link dropdown-toggle" role="button"
+                                    data-bs-toggle="dropdown" aria-expanded="false"
+                                    >Visualization</a>
+                                <ul class="dropdown-menu">
+                                    <li>
+                                        <a class="dropdown-item" href="construction.html">VR
+                                            Streetscape</a>
+                                    </li>
+                                    <li>
+                                        <a class="dropdown-item" href="construction.html">3D
+                                            Objects</a>
+                                    </li>
+                                </ul>
+                            <li class="nav-item dropdown">
+                                <a class="nav-link dropdown-toggle active" role="button"
+                                    data-bs-toggle="dropdown" aria-expanded="false">Types/Form</a>
+                                <ul class="dropdown-menu">
+                                    <li>
+                                        <a class="dropdown-item" href="ula.html">Ula</a>
+                                    </li>
+                                    <li>
+                                        <a class="dropdown-item" href="zir.html">Zīr</a>
+                                    </li>
+                                    <li>
+                                        <a class="dropdown-item" href="kulman.html">Kūlmān</a>
+                                    </li>
+                                    <li>
+                                        <a class="dropdown-item" href="kuldir.html">Kuldīr</a>
+                                    </li>
+                                    <li>
+                                        <a class="dropdown-item" href="birmil.html">Birmil</a>
+                                    </li>
+                                    <li>
+                                        <a class="dropdown-item" href="animal.html">Animal</a>
+                                    </li>
+                                </ul>
+                                <!--                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle" role="button"
+                                data-bs-toggle="dropdown" aria-expanded="false">Language</a>
+                            <ul class="dropdown-menu">
+                                <li>
+                                    <a class="dropdown-item" href="construction.html">English</a>
+                                </li>
+                                <li>
+                                    <a class="dropdown-item" href="construction.html">Arabic</a>
+                                </li>
+                                <li>
+                                    <a class="dropdown-item" href="construction.html">Turkish</a>
+                                </li>
+                                <li>
+                                    <a class="dropdown-item" href="construction.html">Farsi</a>
+                                </li>-->
+                                <!--                            </ul>-->
+                        </ul>
+                    </div>
+                </div>
+            </nav>
+        </header>
+        <main>
+            <div class="content">
+                <div class="row">
+                    <div class="col-md-12 text-column">
+                        <h1>Zīr</h1>
+                        <br>
+                        <p style="text-align: justify">Zīrs operate on the same evaporative
+                            principle as ullal but are much larger, with a barrel body and a pointed
+                            bottom. At around EGP 70, zīrs are a more expensive option, but like
+                            ullal, they are used until broken, then replaced. Because of their
+                            pointed bottom, zīrs are placed in frames, sometime made of cement and
+                            other times built from scrap lumber. A small plastic cup is often
+                            attached for scooping and drinking the water within. The flavor of this
+                            water is much like that from an ula, though some zīr proprietors add
+                            rose water, cut fruit, or fresh mint to their sabīls to improve its
+                            taste and scent on the principle that in charity, one should give the
+                            best they have－what they themselves would like to receive.</p>
+                    </div>
+                </div>
+                <div class="col-md-12 text-column gallery-heading">
+                    <h2>Zīr Photograph Gallery</h2>
+                </div>
+                <div class="col-md-12 gallery-container">
+                    <div class=gallery>
+                        <a href="images/zir1.jpg" data-lightbox="zir"
+                            data-title="This zīr, intended for human use, is accompanied by three containers of water (a tiled basin and two plastic buckets) intended for Cairo’s street cats, dogs, ferrets, insects, birds and other living creatures. Photo by Tessa Farmer.">
+                            <img src="images/zir1.jpg"
+                                alt="A small zīr sits in a metal stand outside the door of a residential building. The zīr is covered with a piece of plywood. A light orange tabby cat is sitting next to the plastic bowls below the zīr set on the tile rim of the doorstep."
+                            >
+                        </a>
+                        <a href="images/zir2.jpg" data-lightbox="zir"
+                            data-title="This fading mural portrays two zīrs and an ula tree. Photo by Tessa Farmer.">
+                            <img src="images/zir2.jpg"
+                                alt="A mural of two zīrs and an ula tree is partially faded from an old stone wall."
+                            >
+                        </a>
+                        <a href="images/zir3.jpg" data-lightbox="zir"
+                            data-title="This zīr was originally kept just inside the doorway of the home behind it, reflecting a domestic water practice the family carried with them from rural Egypt into this informal neighborhood of Cairo. After the homeowner’s mother passed away the previous year, he moved the zīr to the doorstep, transforming it into a sabīl dedicated to her soul. Photo by Tessa Farmer.">
+                            <img src="images/zir3.jpg"
+                                alt="An old zīr is set into a wooden frame and cushioned by an old tire. The clay zīr is covered by a black plastic lid and a light blue plastic cup is set on top. Large slabs of broken concrete wedge the wooden frame together."
+                            >
+                        </a>
+                        <a href="images/zir4.jpg" data-lightbox="zir"
+                            data-title="These zīrs are located in the entryway to a restaurant in an expensive area of town and have been repurposed as decorative planters. Photo by Tessa Farmer.">
+                            <img src="images/zir4.jpg"
+                                alt="Six red clay zīrs with white decorative bands sit in a row in wire stands and have been converted into planters and are filled with small palm trees. A dark brown mashrabiya window is behind the zīrs and a light green chair sits to the left."
+                            >
+                        </a>
+                        <a href="images/zir5.jpg" data-lightbox="zir"
+                            data-title="This is an older sabīl that has been painted in the same light blue color applied to tree trunks to combat extreme heat and pest infestations. Photo by Tessa Farmer.">
+                            <img src="images/zir5.jpg"
+                                alt="An old clay zīr painted light blue sits on a metal frame in the shade of palm trees whose trunks have been painted the same light blue. A bright orange shelf sits beside it."
+                            >
+                        </a>
+                        <a href="images/zir6.jpg" data-lightbox="zir"
+                            data-title="Recent street art mural of a zīr. Photo by Tessa Farmer.">
+                            <img src="images/zir6.jpg"
+                                alt="The outside wall of a residential building has a mural of a zīr painted on a white background with colorful flowers. The arm of a woman can be seen pointing to the ground in front of the mural."
+                            >
+                        </a>
+                        <a href="images/zir7.jpg" data-lightbox="zir"
+                            data-title="This image, taken in winter, shows the zīr wrapped in burlap and turned upside down, illustrating how sabīl use and maintenance follow seasonal rhythms of demand. Photo by Tessa Farmer.">
+                            <img src="images/zir7.jpg"
+                                alt="An old clay zīr is wrapped in burlap and set upside down in a metal frame, seated between the trunk of a tree and a brick wall."
+                            >
+                        </a>
+                        <a href="images/zir8.jpg" data-lightbox="zir"
+                            data-title="This image was taken in the early 2000s in an informal area where housing along a cliffside was demolished by the state due to concerns about safety.">
+                            <img src="images/zir8.jpg"
+                                alt="A young man in a black and white striped shirt sits to the left of a bare tree on the edge of a cliff filled with rubble. A zīr wrapped in burlap is tied to the tree and covered with a piece of plywood. In the background, the tops of buildings can be seen in the fog."
+                            >
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </main>
+        <!-- FOOTER START-->
+        <footer>
+            <div class="container-fluid" id="footer">
+                <div class="row">
+                    <div class="col-md-4">
+                        <a href="https://www.iath.virginia.edu/">
+                            <img class=footerImage src="images/IATH_horizontal_white.png"
+                                alt="UVA IATH Logo" />
+                        </a>
+                    </div>
+                    <div class="col-md-4" style="padding-top:30px">
+                        <p>Directed by <a href="https://anthropology.as.virginia.edu/tessa-farmer"
+                                >Tessa Farmer</a>.</p>
+                    </div>
+                    <div class="col-md-4" style="padding-top:30px">
+                        <p><a href="https://www.virginia.edu/copyright">©</a> 2026 The Rector &
+                            Visitors of the University of Virginia.</p>
+                    </div>
+                </div>
+            </div>
+        </footer>
+        <!-- FOOTER END-->
+    </body>
+</html>

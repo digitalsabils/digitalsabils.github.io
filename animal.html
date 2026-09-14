@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <meta name="description"
+            content="Digital Sabīls is a research project by anthropologist Tessa Farmer that focuses on the role of vernacular sabīls, or charitable water fountains, in Cairo, Egypt.">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Digital Sabīls</title>
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+            rel="stylesheet"
+            integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH"
+            crossorigin="anonymous">
+        <link rel="stylesheet" type="text/css" href="css/style.css" />
+        <link rel="stylesheet" type="text/css" href="css/lightbox.css" />
+        <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js" integrity="sha384-I7E8VVD/ismYTF4hNIPjVp/Zjvgyol6VFvRkX/vR+Vc4jQkC+hVqc2pM8ODewa9r" crossorigin="anonymous"></script>
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.min.js" integrity="sha384-0pUGZvbkm6XF6gxjEnlmuGrJXVbNuzT9qBBavbLwCsOGabYfZo0T0to5eqruptLy" crossorigin="anonymous"></script>
+        <script src="https://code.jquery.com/jquery-3.7.1.min.js" integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo=" crossorigin="anonymous"></script>
+        <script src="js/index_functions.js"></script>
+        <script src="js/lightbox-plus-jquery.js"></script>
+        <!-- Google Fonts -->
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link
+            href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&amp;display=swap"
+            rel="stylesheet">
+    </head>
+    <body>
+        <header>
+            <nav class="navbar navbar-expand-lg bg-body-tertiary">
+                <div class="container-fluid">
+                    <a class="navbar-brand">Digital Sabīls</a>
+                    <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                        data-bs-target="#navbarSupportedContent"
+                        aria-controls="navbarSupportedContent" aria-expanded="false"
+                        aria-label="Toggle navigation">
+                        <span class="navbar-toggler-icon"></span>
+                    </button>
+                    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                        <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                            <li class="nav-item">
+                                <a class="nav-link" aria-current="page" href=index.html
+                                    >Home</a>
+                            </li>
+                            <li class="nav-item dropdown">
+                                <a class="nav-link dropdown-toggle" role="button"
+                                    data-bs-toggle="dropdown" aria-expanded="false">About</a>
+                                <ul class="dropdown-menu">
+                                    <li>
+                                        <a class="dropdown-item" href="about.html">Project</a>
+                                    </li>
+                                    <li>
+                                        <a class="dropdown-item" href="team.html">Team</a>
+                                    </li>
+                                </ul>
+                            <li class="nav-item dropdown">
+                                <a class="nav-link dropdown-toggle" role="button"
+                                    data-bs-toggle="dropdown" aria-expanded="false">History</a>
+                                <ul class="dropdown-menu">
+                                    <li>
+                                        <a class="dropdown-item" href="scholarship.html"
+                                            >Scholarship</a>
+                                    </li>
+                                    <li>
+                                        <a class="dropdown-item" href="construction.html">Old sabīl
+                                            kuttab</a>
+                                    </li>
+                                </ul>
+                            <li class="nav-item">
+                                <a class="nav-link" href="map.html">Map</a>
+                            </li>
+                            <li class="nav-item dropdown">
+                                <a class="nav-link dropdown-toggle" role="button"
+                                    data-bs-toggle="dropdown" aria-expanded="false"
+                                    >Visualization</a>
+                                <ul class="dropdown-menu">
+                                    <li>
+                                        <a class="dropdown-item" href="construction.html">VR
+                                            Streetscape</a>
+                                    </li>
+                                    <li>
+                                        <a class="dropdown-item" href="construction.html">3D
+                                            Objects</a>
+                                    </li>
+                                </ul>
+                            <li class="nav-item dropdown">
+                                <a class="nav-link dropdown-toggle active" role="button"
+                                    data-bs-toggle="dropdown" aria-expanded="false">Types/Form</a>
+                                <ul class="dropdown-menu">
+                                    <li>
+                                        <a class="dropdown-item" href="ula.html">Ula</a>
+                                    </li>
+                                    <li>
+                                        <a class="dropdown-item" href="zir.html">Zīr</a>
+                                    </li>
+                                    <li>
+                                        <a class="dropdown-item" href="kulman.html">Kūlmān</a>
+                                    </li>
+                                    <li>
+                                        <a class="dropdown-item" href="kuldir.html">Kuldīr</a>
+                                    </li>
+                                    <li>
+                                        <a class="dropdown-item" href="birmil.html">Birmil</a>
+                                    </li>
+                                    <li>
+                                        <a class="dropdown-item" href="animal.html">Animal</a>
+                                    </li>
+                                </ul>
+                                <!--                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle" role="button"
+                                data-bs-toggle="dropdown" aria-expanded="false">Language</a>
+                            <ul class="dropdown-menu">
+                                <li>
+                                    <a class="dropdown-item" href="construction.html">English</a>
+                                </li>
+                                <li>
+                                    <a class="dropdown-item" href="construction.html">Arabic</a>
+                                </li>
+                                <li>
+                                    <a class="dropdown-item" href="construction.html">Turkish</a>
+                                </li>
+                                <li>
+                                    <a class="dropdown-item" href="construction.html">Farsi</a>
+                                </li>-->
+                                <!--                            </ul>-->
+                        </ul>
+                    </div>
+                </div>
+            </nav>
+        </header>
+        <main>
+            <div class="content">
+                <div class="row">
+                    <div class="col-md-12 text-column">
+                        <h1>Animal</h1>
+                        <br>
+                        <p style="text-align: justify">In addition to the many forms of sabīls
+                            intended for human audiences, residents of Cairo also create sabīls
+                            targeted at the cats, dogs, birds, ferrets and other non-human creatures
+                            that are common in the city's streets. Some of these are additions at
+                            the base of sabīls for humans, designed to capture runoff for animal use
+                            or as a secondary container to be filled separately. Containers of water
+                            for animals are also placed independently of human sabīls, taking the
+                            form of small clay bowls, leftover plastic containers, or－in the case of
+                            al-Khalifa－tiled basins projecting from walls or sinks cemented into the
+                            sides of buildings. As with the sabīls targeted at humans, these sabīls
+                            gather hasanāt for those who create or maintain them. Plastic containers
+                            of water set out for animals also form a kind of shifting network of
+                            ephemeral sabīls throughout the city, particularly during the summer,
+                            and are placed at various heights to account for different audiences
+                            (e.g. street level for cats or dogs, on balconies, in trees or above a
+                            kiosk for birds).</p>
+                    </div>
+                </div>
+                <div class="col-md-12 text-column gallery-heading">
+                    <h2>Animal Sabīl Photograph Gallery</h2>
+                </div>
+                <div class="col-md-12 gallery-container">
+                    <div class=gallery>
+                        <a href="images/animal1.jpg" data-lightbox="animal"
+                            data-title="Small clay bowl embedded in the ground near the doorway to a home. Photography by Francisca Reis.">
+                            <img src="images/animal1.jpg"
+                                alt="A small clay bowl buried in the ground, half full of water and surrounded by trash and a bird feather."
+                            >
+                        </a>
+                        <a href="images/animal2.jpg" data-lightbox="animal"
+                            data-title="Neighborhoods display distinct local styles of sabīl forms. In al-Khalifa, as this photo shows, there is a notable practice of repurposing sinks for animal-oriented sabīls, reflecting a local elaboration of charitable water provision in multispecies care. Photography by Francisca Reis.">
+                            <img src="images/animal2.jpg"
+                                alt="A window low-set on an old stone wall with a metal grate. A white bathroom sink is cemented into the wall below, full of water."
+                            >
+                        </a>
+                        <a href="images/animal3.jpg" data-lightbox="animal"
+                            data-title="Animal-oriented sabīls are positioned at different points within the streetscape, including at thresholds such as this doorstep example. Photography by Francisca Reis.">
+                            <img src="images/animal3.jpg"
+                                alt="A white pigeon sits on the left side of a bathroom sink that has been set outside and filled with water. There is a stack of red bricks covered by a blanket to the left, and a broom is set behind the sink."
+                            >
+                        </a>
+                        <a href="images/animal4.jpg" data-lightbox="animal"
+                            data-title="By cutting off the tops of several 6-liter plastic bottles, the creator has repurposed them into a simple sabīl for animals. Photography by Francisca Reis.">
+                            <img src="images/animal4.jpg"
+                                alt="In the background, two tuktuks behind a chain-link fence sit in a small empty lot between brick buildings. In the foreground, two water bottles have been cut in half and set out to offer water to animals just outside the fence.  The Palestinian flag is painted on the back wall."
+                            >
+                        </a>
+                        <a href="images/animal5.jpg" data-lightbox="animal"
+                            data-title="Photography by Francisca Reis.">
+                            <img src="images/animal5.jpg"
+                                alt="A white bathroom sink has been cemented into the ground at the corner of two brick walls."
+                            >
+                        </a>
+                        <a href="images/animal6.jpg" data-lightbox="animal"
+                            data-title="Photo by Tessa Farmer.">
+                            <img src="images/animal6.jpg"
+                                alt="A white bucket has been embedded in the ground outside a crumbling stone wall. The bucket is full of relatively clean water but is surrounded by trash."
+                            >
+                        </a>
+                        <a href="images/animal7.jpg" data-lightbox="animal"
+                            data-title="This clay container was put outside of a storefront near the Ibn Tulun mosque after the proprietor noticed an increase in the number of cats and dogs living along this street. Photo by Tessa Farmer.">
+                            <img src="images/animal7.jpg"
+                                alt="An orange tabby cat drinks out of a short clay dish on a sidewalk."
+                            >
+                        </a>
+                        <a href="images/animal8.jpg" data-lightbox="animal"
+                            data-title="Plastic water containers are left out across the city, especially in hotter months, forming an ephemeral network of animal-oriented sabīls. Photo by Tessa Farmer.">
+                            <img src="images/animal8.jpg"
+                                alt="Two hexagonal plastic takeaway containers are set on the wall outside of a mosque courtyard, full of water for birds or other animals."
+                            >
+                        </a>
+                        <a href="images/animal9.jpg" data-lightbox="animal"
+                            data-title="Located outside a carpentry shop, this sabīl is part of the owner’s broader care for local animals. Just around the corner, he pointed out a makeshift wooden shelter he had built for a mother nursing her puppies. Photo by Tessa Farmer.">
+                            <img src="images/animal9.jpg"
+                                alt="Two short, skinny brown dogs drink out of a bucket placed near a kuldīr, which is attached to a wall where there is a black and white mural."
+                            >
+                        </a>
+                        <a href="images/animal10.jpg" data-lightbox="animal"
+                            data-title="Small clay bowls embedded in the cement outside a residential door. Photography by Francisca Reis.">
+                            <img src="images/animal10.jpg"
+                                alt="Two small clay dishes are cemented into the wall between a green metal roll up door and a decorative green metal apartment building door."
+                            >
+                        </a>
+                        <a href="images/animal11.jpg" data-lightbox="animal"
+                            data-title="This clay container was put outside of a storefront near the Ibn Tulun mosque after the proprietor noticed an increase in the number of cats and dogs living along this street. Photo by Tessa Farmer.">
+                            <img src="images/animal11.jpg"
+                                alt="A brown and white dog drinks out of a short clay dish on the sidewalk, with a tuktuk driving by and a man walking in the street in the background."
+                            >
+                        </a>
+                        <a href="images/animal12.jpg" data-lightbox="animal"
+                            data-title="Sabīls are embedded at varying heights within building façades and structures, indicating that their placement is not confined to street level but extends vertically through the urban fabric.  Photo by Tessa Farmer.">
+                            <img src="images/animal12.jpg"
+                                alt="Two clay dishes are set into planter rings on the side of a laundry drying station one story up of a residential street. One clay dish is full of water and the other is full of birdseed."
+                            >
+                        </a>
+                        <a href="images/animal13.jpg" data-lightbox="animal"
+                            data-title="Several clay and plastic dishes set on a platform attached to the outside wall of a mosque to offer water to birds. The Arabic on the green sticker translates to 'We created all things from water.' Photo by Tessa Farmer.">
+                            <img src="images/animal13.jpg"
+                                alt="The branch of a tree partially obstructs the view of several dishes set on a platform attached to the outside wall of a building at the corner to offer water to birds. The dishes are clay and plastic. Below the platform are two stickers in Arabic, one that is partially ripped off, and the other translates to 'We created all things from water.'"
+                            >
+                        </a>
+                        <a href="images/animal14.jpg" data-lightbox="animal"
+                            data-title="The creator of this sabīl has surrounded a repurposed bathroom sink with small plants, creating a decorative arrangement that also represents an inventive extension of charitable practice by combining multiple forms of ongoing charity. Photo by Tessa Farmer.">
+                            <img src="images/animal14.jpg"
+                                alt="A white bathroom sink is cemented into an old stone wall and filled with water. There are several small planters surrounding it with small plants."
+                            >
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </main>
+        <!-- FOOTER START-->
+        <footer>
+            <div class="container-fluid" id="footer">
+                <div class="row">
+                    <div class="col-md-4">
+                        <a href="https://www.iath.virginia.edu/">
+                            <img class=footerImage src="images/IATH_horizontal_white.png"
+                                alt="UVA IATH Logo" />
+                        </a>
+                    </div>
+                    <div class="col-md-4" style="padding-top:30px">
+                        <p>Directed by <a href="https://anthropology.as.virginia.edu/tessa-farmer"
+                                >Tessa Farmer</a>.</p>
+                    </div>
+                    <div class="col-md-4" style="padding-top:30px">
+                        <p><a href="https://www.virginia.edu/copyright">©</a> 2026 The Rector &
+                            Visitors of the University of Virginia.</p>
+                    </div>
+                </div>
+            </div>
+        </footer>
+        <!-- FOOTER END-->
+    </body>
+</html>

@@ -1,0 +1,241 @@
+body {
+    font-family: "Playfair Display", sans-serif;
+    background-color: #f0f0f0;
+    margin: 0;
+}
+
+p {
+    text-align: center;
+}
+
+div {
+    text-align: center;
+}
+
+.playfair-display-400 {
+    font-family: "Playfair Display", serif;
+    font-weight: 400;
+    font-style: normal;
+}
+
+.playfair-display-600 {
+    font-family: "Playfair Display", serif;
+    font-weight: 600;
+    font-style: normal;
+}
+
+.playfair-display-900 {
+    font-family: "Playfair Display", serif;
+    font-weight: 900;
+    font-style: normal;
+}
+
+.center {
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    width: 50%;
+}
+.image-center {
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    width: 75%;
+}
+.content {
+    padding: 40px 0;
+}
+.image-column {
+    padding-top: 20px;
+    padding-bottom: 20px;
+}
+.image-column video {
+    max-width: 100%;
+    margin: 20px 0;
+}
+
+.text-column {
+    padding-top: 40px;
+    padding-bottom: 40px;
+    padding-left: 80px;
+    padding-right: 80px;
+}
+
+.caption {
+    font-size: small;
+    font-style: italic;
+    padding: 10px;
+}
+.caption-button {
+    font-size: medium;
+    font-family: "Roboto", sans-serif;
+    font-weight: 500;
+    font-style: italic;
+    padding: 10px;
+}
+.container {
+  position: relative;
+  text-align: center;
+  color: white;
+  }
+  
+.centered {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+.list {
+    padding-top: 5px;
+}
+
+.masonry {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    grid-auto-rows: 10px;
+    gap: 20px;
+    padding: 20px;
+}
+
+.item {
+    background-color: #ffffff;
+    padding: 20px;
+    box-sizing: border-box;
+    box-shadow: 0 10px 10px rgba(0, 0, 0, 0.1);
+    border-radius: 10px;
+    transition: transform 0.3s;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 2em;
+    color: #fff;
+}
+
+.item
+     a {
+    color: white;
+}
+
+.item:hover {
+    transform: translateY(-10px);
+}
+
+/*animations*/
+.gentle-hover-shake:hover {
+  animation: tilt-shaking 0.3s infinite;
+}
+
+.horizontal-shake:hover {
+  animation: horizontal-shaking .75s infinite;
+}
+.vertical-shake:hover {
+  animation: vertical-shaking .75s infinite;
+}
+
+@keyframes tilt-shaking {
+  0% { transform: rotate(0deg); }
+  25% { transform: rotate(2deg); }
+  50% { transform: rotate(0deg); }
+  75% { transform: rotate(-2deg); }
+  100% { transform: rotate(0deg); }
+}
+@keyframes horizontal-shaking {
+  0% { transform: translateX(0) }
+  25% { transform: translateX(5px) }
+  50% { transform: translateX(-5px) }
+  75% { transform: translateX(5px) }
+  100% { transform: translateX(0) }
+}
+@keyframes vertical-shaking {
+  0% { transform: translateY(0) }
+  25% { transform: translateY(5px) }
+  50% { transform: translateY(-5px) }
+  75% { transform: translateY(5px) }
+  100% { transform: translateY(0) }
+}
+
+/*end animations*/
+
+.item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 10px;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Specific dimensions and colors for each item */
+.item1 {
+    grid-row: span 15;
+    background-color: #ff6f61;
+}
+
+.item2 {
+    grid-row: span 10;
+    background-color: #6b5b95;
+}
+.item3 {
+    grid-row: span 15;
+    background-color: #88b04b;
+}
+
+.item4 {
+    grid-row: span 20;
+    background-color: #d65076;
+}
+
+.item5 {
+    grid-row: span 15;
+    background-color: #ffb347;
+}
+
+.item6 {
+    grid-row: span 25;
+    background-color: #45b8ac;
+}
+
+.item7 {
+    grid-row: span 20;
+    background-color: #e94b3c;
+}
+
+.item8 {
+    grid-row: span 10;
+    background-color: #6c5b7b;
+}
+
+.item9 {
+    grid-row: span 5;
+    background-color: #00a86b;
+}
+
+.item10 {
+    grid-row: span 10;
+    background-color: #b565a7;
+}
+.item11 {
+    grid-row: span 10;
+    background-color: #ff6f61;
+}
+.item12 {
+    grid-row: span 5;
+    background-color: #ffb347;
+}
+
+#footer {
+    background-color: black;
+    font-size: 14px;
+    padding: 10px 0;
+    color: white;
+}
+
+#footer a {
+    color: white;
+}
+
+.footerImage {
+    width: 100%;
+    padding: 15px;
+}
