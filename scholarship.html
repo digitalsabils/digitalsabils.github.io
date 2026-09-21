@@ -17,6 +17,10 @@
         <script src="https://code.jquery.com/jquery-3.7.1.min.js" integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo=" crossorigin="anonymous"></script>
         <script src="js/index_functions.js"></script>
         <script src="js/lightbox-plus-jquery.js"></script>
+
+        <!-- Zotero API Client Library -->
+        <script src="https://unpkg.com/zotero-api-client"></script>
+
         <!-- Google Fonts -->
         <link rel="preconnect" href="https://fonts.googleapis.com">
         <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -132,32 +136,7 @@
                 <div class="row">
                     <div class="col-md-12 text-column">
                         <h1>Scholarship</h1>
-                        <br>
-                        <br>
-                        <br>
-                        <p style="text-align: center">This page is under construction, but will host
-                            an annotated bibliography and links to sources for research related to
-                            sabīls in English, Arabic, Turkish, and Farsi.</p>
-                        <br>
-                        <a href="index.html">Return to Homepage</a>
-                        <br>
-                        <br>
-                        <br>
-                        <br>
-                        <br>
-                        <br>
-                        <br>
-                        <br>
-                        <br>
-                        <br>
-                        <br>
-                        <br>
-                        <br>
-                        <br>
-                        <br>
-                        <br>
-                        <br>
-                        <br>
+                        <ul id="item-list"></ul>
                     </div>
                 </div>
             </div>
@@ -184,5 +163,8 @@
             </div>
         </footer>
         <!-- FOOTER END-->
+
+        <script type="module" src="js/scholarship.js"></script>
+
     </body>
 </html>

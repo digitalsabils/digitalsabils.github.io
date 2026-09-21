@@ -304,3 +304,8 @@ a {
     width: 100%;
     padding: 15px;
 }
+
+/* Scholarship Styles */
+#item-list {
+    text-align: left;
+}
