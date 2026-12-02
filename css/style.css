@@ -89,6 +89,18 @@ a {
     margin: 20px 0;
 }
 
+.varady-image {
+    padding-top: 40px;
+    padding-bottom: 20px;
+    padding-left: 40px;
+    padding-right: 40px;
+}
+
+.varady-image img {
+    max-width: 100%;
+    margin: 20px 0;
+}
+
 .text-column {
     padding-top: 40px;
     padding-bottom: 40px;
@@ -97,7 +109,8 @@ a {
 }
 
 .caption {
-    font-size: small;
+    font-size: 0.9rem;
+    font-style: italic;
     padding: 10px;
     color: black;
 }
